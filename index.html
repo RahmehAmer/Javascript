@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Jacket - Chic</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-brand">
+                    <a href="#top"><img src="assets/logo.png" alt="Logo" class="logo"></a>
+                    <div class="star-rating">
+                        <span class="star-icon">⭐</span>
+                        <span class="rating-text">4.5 stars rated</span>
+                    </div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#details">Details</a></li>
+                        <li><a href="#price">Price</a></li>
+                        <li><a href="#return-policy">Return Policy</a></li>
+                    </ul>
+                </nav>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search..." class="search-input">
+                </div>
+                <div class="language-selector">
+                    <div class="lang-dropdown">
+                        <button class="lang-btn" onclick="toggleLanguageDropdown()">
+                            <span class="lang-icon">🌐</span>
+                            <span id="current-lang">EN</span>
+                            <span class="dropdown-arrow">▼</span>
+                        </button>
+                        <div id="lang-options" class="lang-options">
+                            <div class="lang-option active" data-lang="EN">EN</div>
+                            <div class="lang-option" data-lang="AR">AR</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="cart-icon">
+                    <button id="cart-btn" class="cart-btn">
+                        <span class="cart-emoji">🛒</span>
+                        <span id="cart-counter" class="cart-counter">0</span>
+                    </button>
+                </div>
+                <div class="theme-toggle">
+                    <button id="theme-toggle-btn" class="theme-toggle-btn">
+                        <span id="sun-icon" class="theme-icon">☀️</span>
+                        <span id="moon-icon" class="theme-icon hidden">🌙</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="price" class="hero">
+        <div class="container">
+            <div class="hero-main">
+                <div class="hero-content">
+                    <img src="assets/jacket 2.jpg" alt="Women's Jacket" class="hero-image">
+                    <div class="product-info-column">
+                        <h3>Fashionable And Casual Women's Jacket for Winter </h3>
+                        <div class="price-section">
+                            <div class="prices-row">
+                                <span class="current-price">20 JOD</span>
+                                <span class="original-price">30 JOD</span>
+                            </div>
+                            <div class="size-selector">
+                                <span class="size-label">Please select size:</span>
+                                <div class="size-options">
+                                    <button class="size-option" data-size="S">S</button>
+                                    <button class="size-option" data-size="M">M</button>
+                                    <button class="size-option" data-size="L">L</button>
+                                    <button class="size-option" data-size="XL">XL</button>
+                                </div>
+                            </div>
+                            <div class="quantity-selector">
+                                <span class="quantity-label">Qty:</span>
+                                <select class="quantity-dropdown">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                </select>
+                            </div>
+                            <button class="cta-button">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="image-gallery">
+                        <img src="assets/jacket 1.jpg" alt="Women's Jacket View 1" class="gallery-image">
+                        <img src="assets/jacket 2.jpg" alt="Women's Jacket View 2" class="gallery-image">
+                        <img src="assets/jacket 3.jpg" alt="Women's Jacket View 3" class="gallery-image">
+                        <img src="assets/jacket 4.jpg" alt="Women's Jacket View 4" class="gallery-image">
+                        <img src="assets/jacket 1.jpg" alt="Women's Jacket View 5" class="gallery-image">
+                        <img src="assets/jacket 3.jpg" alt="Women's Jacket View 6" class="gallery-image">
+                    </div>
+                    <p class="product-description">A stylish women's jacket that combines comfort, warmth and a modern look! Perfect for everyday wear.</p>
+                    <div class="delivery-info">
+                        <h3>Free shipping for this item</h3>
+                        <p><span class="delivery-icon">🚚</span> Free delivery in 2–4 days</p>
+                        <p><span class="delivery-icon">↩️</span> Easy returns within 14 days</p>
+                        <button id="shipping-cta-btn" class="shipping-cta-btn">Fast shipping? click here</button>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-reviews-section">
+        <div class="container">
+            <div class="features-reviews-grid">
+                <div class="left-content">
+                    <div class="product-features">
+                        <h3>Product Features</h3>
+                        <ul class="features-grid">
+                            <li class="feature-item">Keep you warm</li>
+                            <li class="feature-item">Easy to match with different outfits</li>
+                            <li class="feature-item">Lightweight and comfortable</li>
+                            <li class="feature-item">Perfect for everyday wear</li>
+                        </ul>
+                    </div>
+
+                    <div id="details" class="product-details">
+                        <div class="details-size-guide-row">
+                            <div class="details-content">
+                                <h3>Product Details</h3>
+                                <p><span class="detail-icon">🧵</span><strong>Material:</strong> Polyester/Cotton blend</p>
+                                <p><span class="detail-icon">🎨</span><strong>Color:</strong> Green</p>
+                                <p><span class="detail-icon">📏</span><strong>Sizes:</strong> S - M - L - XL</p>
+                                <p><span class="detail-icon">📐</span><strong>Length:</strong> Mid-length</p>
+                                <p><span class="detail-icon">🔒</span><strong>Closure:</strong> Zipper with buttons</p>
+                            </div>
+                            <button class="size-guide-btn" onclick="toggleSizeGuide()">Size Guide</button>
+                        </div>
+
+                        <div id="sizeGuideModal" class="size-guide-modal">
+                            <div class="size-guide-content">
+                                <span class="close-modal" onclick="toggleSizeGuide()">&times;</span>
+                                <h4>Size Guide</h4>
+                                <ul>
+                                    <li><strong>S:</strong> Chest 36-38", Waist 30-32", Length 28"</li>
+                                    <li><strong>M:</strong> Chest 38-40", Waist 32-34", Length 29"</li>
+                                    <li><strong>L:</strong> Chest 40-42", Waist 34-36", Length 30"</li>
+                                    <li><strong>XL:</strong> Chest 42-44", Waist 36-38", Length 31"</li>
+                                </ul>
+                                <p class="size-note">* Measurements are approximate and may vary by 1-2 inches</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="customer-reviews">
+                    <div class="reviews-header">
+                        <h3>Customers Reviews</h3>
+                        <div class="rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-number">4.5</span>
+                            <span class="review-count">(128 reviews)</span>
+                        </div>
+                    </div>
+                    <div class="reviews-list">
+                        <div class="review">
+                            <div class="review-stars">★★★★★</div>
+                            <p>"Absolutely love this jacket! Perfect for winter and so stylish."</p>
+                            <cite>- Sarah M.</cite>
+                        </div>
+                        <div class="review">
+                            <div class="review-stars">★★★★☆</div>
+                            <p>"Great quality and warm. Just what I needed for cold weather."</p>
+                            <cite>- Emily R.</cite>
+                        </div>
+                        <div class="review">
+                            <div class="review-stars">★★★★★</div>
+                            <p>"Beautiful design and excellent craftsmanship. Highly recommend!"</p>
+                            <cite>- Jessica L.</cite>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faqs" class="faqs-section">
+        <div class="container">
+            <h3>FAQs</h3>
+            <div class="faqs-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <p>How should I wash the jacket?</p>
+                        <span class="faq-arrow" data-faq="1">▼</span>
+                    </div>
+                    <div class="faq-answer" id="faq-answer-1">
+                        <p>Machine wash cold on gentle cycle. Use mild detergent and avoid bleach. Hang dry or tumble dry on low heat. Do not iron directly on the fabric - use a cloth if needed.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <p>What material is the jacket made of?</p>
+                        <span class="faq-arrow" data-faq="2">▼</span>
+                    </div>
+                    <div class="faq-answer" id="faq-answer-2">
+                        <p>The jacket is made of a comfortable polyester/cotton blend that provides warmth, durability, and easy maintenance while remaining lightweight and stylish.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <p>Can I return or exchange the jacket?</p>
+                        <span class="faq-arrow" data-faq="3">▼</span>
+                    </div>
+                    <div class="faq-answer" id="faq-answer-3">
+                        <p>Yes! We offer a 14-day return policy. Items must be in original condition with tags attached. For exchanges, please contact our customer service team within 14 days of receipt.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section brand-section">
+                    <h3><a href="#price">Chic</a></h3>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 id="return-policy">Return Policy</h3>
+                    <p>We offer a 14-day return policy on all items. Items must be in original condition with tags attached.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-modal-content">
+            <span class="cart-close-modal" onclick="closeCartModal()">&times;</span>
+            <h3>Shopping Cart</h3>
+            <div id="cart-items" class="cart-items">
+                <!-- Cart items will be added here dynamically -->
+            </div>
+            <div class="cart-total">
+                <p>Total Items: <span id="total-items">0</span></p>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+</body>
+</html>
